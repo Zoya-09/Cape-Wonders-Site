@@ -1,0 +1,320 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f9f9fb;
+    color: #333;
+}
+
+/* Header Styling */
+header {
+    background-color: #2e4053;
+    color: white;
+    padding: 2em;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #d5d8dc;
+}
+* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #1a1a2e; /* Matching header background */
+    padding: 0.75em 0;
+}
+
+nav a {
+    color: #f5f5f5; /* Light text */
+    padding: 0.75em 1.5em;
+    margin: 0 0.5em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, background 0.3s ease;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #3a3a5e; /* Darker shade for hover effect */
+    color: #e6e6e6; /* Slightly lighter text on hover */
+}
+
+/* Mission Section */
+.mission-section {
+    text-align: center;
+    padding: 3em 1em;
+    background-color: #f7f9fc;
+}
+
+.mission-parallax {
+    background-image: url('../website/cp/mountain-3635770.jpg'); /* Replace with your image */
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(73, 107, 144);
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+    margin: 0 auto 1.5em auto;
+    max-width: 800px;
+}
+
+.parallax-text {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.mission-content {
+    max-width: 800px;
+    margin: 1.5em auto;
+    padding: 1.5em;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* About Card */
+.about-card {
+    padding: 2em;
+    background-color: #f2f2f2;
+    margin: 2em auto;
+    max-width: 800px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-card h2 {
+    font-size: 1.8em;
+    margin-bottom: 0.5em;
+    color: #2e4053;
+}
+
+/* Team Section */
+.meet-the-team {
+    padding: 3em 1em;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.meet-the-team h2 {
+    font-size: 2em;
+    color: #2e4053;
+    margin-bottom: 1em;
+}
+
+.team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.team-member {
+    text-align: center;
+    max-width: 200px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1em;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.team-member img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1em;
+}
+
+.team-member h3 {
+    font-size: 1.3em;
+    color: #333;
+}
+
+.team-member p {
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* Our Services Section */
+.our-services {
+    padding: 3em 1em;
+    text-align: center;
+    background-color: #f7f9fc;
+}
+
+.our-services h2 {
+    font-size: 2em;
+    color: #2e4053;
+    margin-bottom: 1em;
+}
+
+.our-services ul {
+    list-style-type: none;
+    padding: 0;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.our-services li {
+    margin: 0.5em 0;
+}
+
+/* Why Choose Us Section */
+.why-choose-us {
+    padding: 3em 1em;
+    text-align: center;
+    background-color: #ffffff;
+    max-width: 800px;
+    margin: 2em auto;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.why-choose-us h2 {
+    font-size: 2em;
+    color: #2e4053;
+    margin-bottom: 1em;
+}
+
+.why-choose-us p {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Testimonials Section */
+.testimonials {
+    padding: 3em 1em;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2em;
+    color: #2e4053;
+    margin-bottom: 1em;
+}
+
+.testimonials blockquote {
+    font-size: 1.1em;
+    color: #333;
+    margin: 1.5em auto;
+    max-width: 700px;
+    font-style: italic;
+    padding: 1em;
+    border-left: 4px solid #67caa7;
+}
+
+.testimonials cite {
+    display: block;
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 0.5em;
+}
+
+/* Feedback Form Section */
+.feedback-form {
+    max-width: 600px;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.feedback-form h2 {
+    font-size: 2em;
+    color: #2e4053;
+    margin-bottom: 1em;
+}
+
+.feedback-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+    width: 100%;
+    padding: 0.8em;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.feedback-form button {
+    padding: 0.8em;
+    background-color: #67caa7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Contact Information Section */
+.contact-info {
+    padding: 3em 1em;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.contact-info h2 {
+    font-size: 2em;
+    color: #2e4053;
+    margin-bottom: 1em;
+}
+
+.contact-info p,
+.contact-info ul {
+    font-size: 1.1em;
+    color: #555;
+}
+
+.contact-info ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-info li {
+    margin: 0.5em 0;
+}
+
+/* Footer */
+footer {
+    background-color: #2e4053;
+    color: white;
+    padding: 1em;
+    text-align: center;
+    font-size: 0.9em;
+}

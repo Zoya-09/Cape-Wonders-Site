@@ -1,0 +1,78 @@
+/* General Content Styling */
+.content-section {
+    padding: 2em;
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+}
+
+/* Section Headings */
+.content-section h2, .content-section h3 {
+    color: #4CAF50; /* Green for section headings */
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+/* Paragraphs and Lists */
+.content-section p, .content-section ul {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1.5em;
+}
+
+.content-section ul li {
+    margin-bottom: 0.5em;
+}
+
+/* Images within Sections */
+.content-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 1em;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Grid */
+.image-grid {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1em;
+}
+
+.image-grid img {
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Styling */
+footer {
+    background-color: #004d40; /* Dark green background */
+    color: #ffffff; /* White text */
+    padding: 1em;
+    text-align: center;
+}
+
+footer .footer-grid {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 1em;
+}
+
+footer .footer-grid div {
+    color: #ffffff;
+}
+
+footer .footer-grid div a {
+    color: #b2dfdb;
+    text-decoration: none;
+}
+
+footer .footer-grid div a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
